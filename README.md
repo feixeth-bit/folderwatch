@@ -3,7 +3,7 @@
   - SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
-# Folder Watch
+# Folder Watch -
 
 [Version française](README.fr.md)
 
