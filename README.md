@@ -100,7 +100,7 @@ such hostings), run `occ` with the PHP binary of the site.
 Enabling the app registers two background jobs: sending alerts (at most once a minute) and a daily clean-up. When
 updating, `occ upgrade` applies the database migrations.
 
-### What the instance must provide
+### What the instance must provide :
 
 Three points decide how reliable the alerts are. Each one is **checked and reported** in *Administration → Overview*
 (three "Folder Watch: …" checks) and, with the same messages, at the top of the administration page of the app:
